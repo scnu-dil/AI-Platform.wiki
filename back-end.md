@@ -4,7 +4,7 @@
 # 添加功能模块
 
 
-1.于manager.py文件中添加路由及函数
+1.于manager.py文件中添加恰当的路由及视图函数
 
 ```
 @app.route('/api/nlp')

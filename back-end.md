@@ -20,7 +20,7 @@ const path = 'http://127.0.0.1:5000/api/nlp'
 ```
 3.本地开发调试无误后进入服务器进行部署，此时只需将第2步骤的地址更改为服务器地址即可。
 
-4.为了方便后来者的开发，请务必将新安装的模块包存入requirements.txt文件中
+4.为了方便后来者的开发，请务必将虚拟坏境中（venv）新安装的模块包存入requirements.txt文件中
 ```
 # 进入AI-Platform文件
 pip freeze > requirements.txt
